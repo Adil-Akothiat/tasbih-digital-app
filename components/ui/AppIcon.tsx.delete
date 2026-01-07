@@ -1,0 +1,17 @@
+// import MaterialIcons from "@expo/vector-icons/MaterialIcons";
+// import { ComponentProps } from "react";
+
+// type AppIconProps = {
+//     name: ComponentProps<typeof MaterialIcons>['name'],
+//     size?: number,
+//     color: string,
+// }
+// export function AppIcon ({ name, size, color }:AppIconProps) {
+//     return (
+//     <MaterialIcons
+//       name={name}
+//       size={size}
+//       color={color}
+//     />
+//   );
+// }
